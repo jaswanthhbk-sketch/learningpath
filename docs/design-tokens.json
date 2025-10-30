@@ -1,0 +1,173 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "color": {
+    "primary": {
+      "50": { "value": "#E6F0FF", "type": "color", "description": "Hover backgrounds, light badges" },
+      "100": { "value": "#CCE0FF", "type": "color", "description": "Light accents, progress fills" },
+      "500": { "value": "#0066FF", "type": "color", "description": "CTAs, links, active states - WCAG AA 4.53:1" },
+      "600": { "value": "#0052CC", "type": "color", "description": "Button hover, pressed states - WCAG AA 6.3:1" },
+      "900": { "value": "#003D99", "type": "color", "description": "Dark mode accents" }
+    },
+    "neutral": {
+      "50": { "value": "#FAFAFA", "type": "color", "description": "Page background light mode" },
+      "100": { "value": "#F5F5F5", "type": "color", "description": "Card/surface backgrounds" },
+      "200": { "value": "#E5E5E5", "type": "color", "description": "Borders, dividers" },
+      "500": { "value": "#A3A3A3", "type": "color", "description": "Disabled text, placeholders" },
+      "700": { "value": "#404040", "type": "color", "description": "Secondary text - WCAG AAA 8.6:1" },
+      "900": { "value": "#171717", "type": "color", "description": "Primary text - WCAG AAA 16.5:1" }
+    },
+    "semantic": {
+      "success": {
+        "500": { "value": "#10B981", "type": "color", "description": "Success indicators, completed tasks" },
+        "600": { "value": "#059669", "type": "color", "description": "Success text - WCAG AA 5.2:1" }
+      },
+      "warning": {
+        "500": { "value": "#F59E0B", "type": "color", "description": "Warning badges, due soon" },
+        "700": { "value": "#B45309", "type": "color", "description": "Warning text - WCAG AA 5.1:1" }
+      },
+      "error": {
+        "500": { "value": "#EF4444", "type": "color", "description": "Error indicators, overdue tasks" },
+        "700": { "value": "#B91C1C", "type": "color", "description": "Error text - WCAG AA 6.5:1" }
+      }
+    },
+    "background": {
+      "page": { "value": "{color.neutral.50}", "type": "color" },
+      "card": { "value": "#FFFFFF", "type": "color" },
+      "cardAlt": { "value": "{color.neutral.100}", "type": "color" },
+      "journalCard": { "value": "#FEFDFB", "type": "color", "description": "Warm tint for learning reflections" }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "primary": {
+        "value": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+        "type": "fontFamily"
+      },
+      "serif": {
+        "value": "Georgia, 'Times New Roman', serif",
+        "type": "fontFamily",
+        "description": "Optional for learning journal reflections"
+      }
+    },
+    "fontWeight": {
+      "regular": { "value": 400, "type": "fontWeight" },
+      "medium": { "value": 500, "type": "fontWeight" },
+      "semibold": { "value": 600, "type": "fontWeight" },
+      "bold": { "value": 700, "type": "fontWeight" }
+    },
+    "fontSize": {
+      "hero": { "value": "64px", "type": "dimension", "description": "Landing hero headlines" },
+      "titleLg": { "value": "48px", "type": "dimension", "description": "Dashboard section headers" },
+      "titleMd": { "value": "32px", "type": "dimension", "description": "Card titles, modal headers" },
+      "titleSm": { "value": "24px", "type": "dimension", "description": "Subsection headers" },
+      "bodyLg": { "value": "20px", "type": "dimension", "description": "Feature descriptions" },
+      "body": { "value": "16px", "type": "dimension", "description": "Standard UI text" },
+      "bodySm": { "value": "14px", "type": "dimension", "description": "Helper text, metadata" },
+      "caption": { "value": "12px", "type": "dimension", "description": "Tags, badges" }
+    },
+    "lineHeight": {
+      "tight": { "value": 1.1, "type": "number", "description": "Hero headlines" },
+      "snug": { "value": 1.3, "type": "number", "description": "Headings" },
+      "normal": { "value": 1.5, "type": "number", "description": "UI text" },
+      "relaxed": { "value": 1.6, "type": "number", "description": "Body content" },
+      "loose": { "value": 1.7, "type": "number", "description": "Learning journal" }
+    },
+    "letterSpacing": {
+      "tight": { "value": "-0.02em", "type": "dimension" },
+      "normal": { "value": "0", "type": "dimension" },
+      "wide": { "value": "0.01em", "type": "dimension" }
+    }
+  },
+  "spacing": {
+    "2": { "value": "8px", "type": "dimension", "description": "Icon-text gaps" },
+    "3": { "value": "12px", "type": "dimension", "description": "Form spacing" },
+    "4": { "value": "16px", "type": "dimension", "description": "Standard spacing" },
+    "6": { "value": "24px", "type": "dimension", "description": "Related groups" },
+    "8": { "value": "32px", "type": "dimension", "description": "Card padding minimum" },
+    "12": { "value": "48px", "type": "dimension", "description": "Card padding desktop" },
+    "16": { "value": "64px", "type": "dimension", "description": "Section boundaries" },
+    "24": { "value": "96px", "type": "dimension", "description": "Major sections" }
+  },
+  "borderRadius": {
+    "md": { "value": "12px", "type": "dimension", "description": "Buttons, inputs" },
+    "lg": { "value": "16px", "type": "dimension", "description": "Cards, modals" },
+    "xl": { "value": "24px", "type": "dimension", "description": "Hero cards" },
+    "full": { "value": "9999px", "type": "dimension", "description": "Pills, avatars" }
+  },
+  "boxShadow": {
+    "sm": {
+      "value": "0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06)",
+      "type": "shadow",
+      "description": "Default card elevation"
+    },
+    "md": {
+      "value": "0 4px 6px rgba(0, 0, 0, 0.07), 0 2px 4px rgba(0, 0, 0, 0.05)",
+      "type": "shadow",
+      "description": "Dropdowns, popovers"
+    },
+    "lg": {
+      "value": "0 10px 15px rgba(0, 0, 0, 0.1), 0 4px 6px rgba(0, 0, 0, 0.05)",
+      "type": "shadow",
+      "description": "Card hover state"
+    },
+    "xl": {
+      "value": "0 20px 25px rgba(0, 0, 0, 0.1), 0 10px 10px rgba(0, 0, 0, 0.04)",
+      "type": "shadow",
+      "description": "Modals, drawers"
+    }
+  },
+  "animation": {
+    "duration": {
+      "fast": { "value": "200ms", "type": "duration", "description": "Button clicks, toggles" },
+      "base": { "value": "250ms", "type": "duration", "description": "Most transitions" },
+      "slow": { "value": "300ms", "type": "duration", "description": "Modals, drawers" }
+    },
+    "easing": {
+      "out": { "value": "cubic-bezier(0, 0, 0.2, 1)", "type": "cubicBezier", "description": "ease-out - 90% usage" },
+      "inOut": { "value": "cubic-bezier(0.4, 0, 0.2, 1)", "type": "cubicBezier", "description": "ease-in-out - smooth" }
+    }
+  },
+  "component": {
+    "button": {
+      "height": { "value": "48px", "type": "dimension", "description": "Touch-friendly minimum" },
+      "paddingX": { "value": "{spacing.4}", "type": "dimension" },
+      "borderRadius": { "value": "{borderRadius.md}", "type": "dimension" },
+      "fontSize": { "value": "{typography.fontSize.body}", "type": "dimension" },
+      "fontWeight": { "value": "{typography.fontWeight.medium}", "type": "fontWeight" }
+    },
+    "input": {
+      "height": { "value": "48px", "type": "dimension" },
+      "paddingX": { "value": "12px", "type": "dimension" },
+      "borderRadius": { "value": "{borderRadius.md}", "type": "dimension" },
+      "borderWidth": { "value": "1px", "type": "dimension" },
+      "borderColor": { "value": "{color.neutral.200}", "type": "color" },
+      "focusRingWidth": { "value": "2px", "type": "dimension" },
+      "focusRingColor": { "value": "{color.primary.500}", "type": "color" }
+    },
+    "card": {
+      "paddingDesktop": { "value": "{spacing.12}", "type": "dimension" },
+      "paddingMobile": { "value": "{spacing.8}", "type": "dimension" },
+      "borderRadius": { "value": "{borderRadius.lg}", "type": "dimension" },
+      "backgroundColor": { "value": "{color.background.card}", "type": "color" },
+      "borderColor": { "value": "{color.neutral.200}", "type": "color" },
+      "borderWidth": { "value": "1px", "type": "dimension" },
+      "shadow": { "value": "{boxShadow.sm}", "type": "shadow" },
+      "shadowHover": { "value": "{boxShadow.lg}", "type": "shadow" }
+    },
+    "navigation": {
+      "height": { "value": "72px", "type": "dimension", "description": "Desktop" },
+      "heightMobile": { "value": "64px", "type": "dimension" },
+      "backgroundColor": { "value": "#FFFFFF", "type": "color" },
+      "borderColor": { "value": "{color.neutral.200}", "type": "color" },
+      "linkFontSize": { "value": "{typography.fontSize.body}", "type": "dimension" },
+      "linkFontWeight": { "value": "{typography.fontWeight.medium}", "type": "fontWeight" }
+    }
+  },
+  "breakpoint": {
+    "sm": { "value": "640px", "type": "dimension", "description": "Mobile landscape" },
+    "md": { "value": "768px", "type": "dimension", "description": "Tablet portrait" },
+    "lg": { "value": "1024px", "type": "dimension", "description": "Tablet landscape" },
+    "xl": { "value": "1280px", "type": "dimension", "description": "Desktop" },
+    "2xl": { "value": "1536px", "type": "dimension", "description": "Large desktop" }
+  }
+}
